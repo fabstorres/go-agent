@@ -1,0 +1,12 @@
+# Go build artifacts
+*.exe
+*.test
+*.out
+/tmp/
+
+# IDE specific files
+.vscode/
+.idea/
+
+# Dependencies (if we were using modules/vendor, though go.mod/go.sum are present)
+/vendor/
